@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.kpi.comsys.collections.WordCounterTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-14T23:48:14.515Z" hostname="DESKTOP-T57FGS3" time="0.05">
+  <properties/>
+  <testcase name="ignoresNonLatinLetters()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.025"/>
+  <testcase name="countWordsRejectsNull()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.002"/>
+  <testcase name="splitsByNonAlphanumericCharacters()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.002"/>
+  <testcase name="returnsUniqueWords()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.003"/>
+  <testcase name="getUniqueWordsRejectsNull()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.002"/>
+  <testcase name="ignoresEmptyAndNullLines()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.002"/>
+  <testcase name="returnsEmptyResultsForEmptyList()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.003"/>
+  <testcase name="countsWordsIgnoringCase()" classname="ua.kpi.comsys.collections.WordCounterTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
